@@ -20,4 +20,4 @@ Project CRUD Produk menggunakan PHP dan MySQL
 3. Jalankan di browser: `localhost/php-crud-products/public`
 
 ## 👩‍💻 Author
-Ni Putu Santi Arini — Universitas XYZ
+Ni Luh Putu Santi Arini — ITB STIKOM BALI
